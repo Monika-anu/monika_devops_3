@@ -2,8 +2,8 @@
 public class AppTest {
     public static void main(String[] args) {
 
-        int a = 101;
-        int b = 20;
+        int a = 100;
+        int b = 200;
         int sum = a + b;
 
         System.out.println("Testing Java application");
@@ -11,7 +11,7 @@ public class AppTest {
         System.out.println("Value of b: " + b);
         System.out.println("Calculated sum: " + sum);
 
-        if (sum == 30) {
+        if (sum == 300) {
             System.out.println("Test passed");
         } else {
             throw new RuntimeException("Test failed");
